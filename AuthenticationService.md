@@ -2,7 +2,7 @@
 Authenticate service provides authentication web methods for fakelook client
 ****
 
-#### Web Methods #
+### Web Methods #
 
 * [Login](Login)
 ***
