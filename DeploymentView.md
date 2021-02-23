@@ -1,0 +1,1 @@
+In this page you should add diagram describe how your product is deployed in Azure environment. (Docker, Kubernetes, DBs...)
