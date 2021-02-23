@@ -1,5 +1,6 @@
 ### Description
-Login web method provides authentication mechanism for Fakelook front end clients
+Login web method provides authentication mechanism for Fakelook front end clients. upon successful login the server response with an authentication token which indicates that the user is granted to access the server. The authentication token has expiration time, in case the user is not active for the the token expiration period the token will be deprecated and the user will have to login again to the system.
+Each valid request from the client to the server will renew the token expiration timeout.
 ****
 
 ### Request URI
