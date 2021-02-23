@@ -7,9 +7,9 @@ Welcome to FakeLook Wiki!!
 
 ### FakeLook Design ###
 * [Entities](Entities)
-* [ClassDiagram](Class Diagram)
+* [Class Diagram](ClassDiagram)
 * [Configuration](Configuration)
-* [DesignDecisions](Design Decisions)
+* [Design Decisions](DesignDecisions)
 
 ### FakeLook WebServices ###
 * [AuthenticationService](AuthenticationService)
